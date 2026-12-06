@@ -1,0 +1,129 @@
+/* Just the Facts Studios: the studio's look, from its splash screen (StudioSplash): parchment, brown ink, the red stamp. */
+@font-face { font-family: "Luckiest Guy"; src: url("fonts/LuckiestGuy-Regular.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "Crimson Pro"; src: url("fonts/CrimsonPro-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Crimson Pro"; src: url("fonts/CrimsonPro-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Crimson Pro"; src: url("fonts/CrimsonPro-Italic.ttf") format("truetype"); font-style: italic; font-display: swap; }
+
+:root {
+    --parchment: #e9d6ad;
+    --parchment-dark: #dcc493;
+    --card: #f3e6c8;
+    --ink: #3a2210;
+    --ink-soft: #6b4a2c;
+    --red: #c4333b;
+    --red-dark: #9e2229;
+    --edge: #b89a64;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--parchment); }
+
+body {
+    margin: 0;
+    color: var(--ink);
+    font: 400 1.2rem/1.5 "Crimson Pro", Georgia, serif;
+    background:
+        radial-gradient(ellipse at top, rgba(255, 248, 225, 0.55), transparent 60%),
+        radial-gradient(ellipse at bottom, rgba(120, 80, 30, 0.12), transparent 70%),
+        var(--parchment);
+    min-height: 100vh;
+}
+
+a { color: var(--red-dark); }
+a:hover { color: var(--red); }
+
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+h1, h2, h3, .display { font-family: "Luckiest Guy", "Arial Black", sans-serif; font-weight: 400; letter-spacing: 0.02em; line-height: 1.1; }
+
+/* ---- the header: the stamp and the name */
+.masthead { text-align: center; padding: 56px 0 28px; }
+.stamp {
+    display: inline-block;
+    padding: 10px 26px 2px;
+    border: 7px solid var(--red);
+    border-radius: 10px;
+    color: var(--red);
+    font-family: "Luckiest Guy", sans-serif;
+    font-size: clamp(4rem, 13vw, 7.5rem);
+    line-height: 1;
+    transform: rotate(-6deg);
+    opacity: 0.92;
+    text-decoration: none;
+    -webkit-mask-image: radial-gradient(circle at 30% 40%, #000 60%, rgba(0, 0, 0, 0.82) 100%);
+}
+.stamp.small { font-size: 2.1rem; border-width: 4px; padding: 5px 12px 0; border-radius: 6px; }
+.studio-name { margin: 26px 0 4px; font-size: clamp(1.9rem, 5vw, 2.8rem); color: var(--ink); }
+.lede { margin: 0 auto; max-width: 640px; font-size: 1.35rem; color: var(--ink-soft); font-style: italic; }
+
+nav.top { display: flex; justify-content: space-between; align-items: center; padding: 18px 0; }
+nav.top a { text-decoration: none; }
+nav.top .links a { margin-left: 18px; font-family: "Luckiest Guy", sans-serif; font-size: 1.05rem; letter-spacing: 0.03em; }
+
+/* ---- the games */
+.section-title { text-align: center; font-size: 2.1rem; margin: 36px 0 22px; color: var(--ink); }
+.games { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 26px; }
+.game {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background: var(--card);
+    border: 2px solid var(--edge);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 6px 0 rgba(74, 42, 20, 0.18);
+}
+.game img { display: block; width: 100%; aspect-ratio: 630 / 500; object-fit: cover; border-bottom: 2px solid var(--edge); }
+.game .body { padding: 16px 18px 18px; display: flex; flex-direction: column; flex: 1; }
+.game h3 { margin: 0 0 6px; font-size: 1.55rem; }
+.game p { margin: 0 0 12px; font-size: 1.1rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+.chip { font-size: 0.85rem; padding: 1px 10px; border-radius: 999px; border: 1.5px solid var(--ink-soft); color: var(--ink-soft); }
+.chip.soon { border-color: var(--red); color: var(--red); }
+.buttons { display: flex; gap: 10px; margin-top: auto; flex-wrap: wrap; }
+.button {
+    display: inline-block;
+    padding: 7px 16px 3px;
+    border-radius: 8px;
+    background: var(--red);
+    color: #fff6e6;
+    font-family: "Luckiest Guy", sans-serif;
+    font-size: 1.05rem;
+    letter-spacing: 0.03em;
+    text-decoration: none;
+    box-shadow: 0 3px 0 var(--red-dark);
+}
+.button:hover { background: var(--red-dark); color: #fff6e6; }
+.button.quiet { background: transparent; color: var(--ink); border: 2px solid var(--ink-soft); box-shadow: none; padding: 5px 14px 1px; }
+.button.quiet:hover { background: rgba(74, 42, 20, 0.08); color: var(--ink); }
+/* ---- the community box */
+.community {
+    margin: 48px auto 0;
+    max-width: 760px;
+    text-align: center;
+    background: var(--card);
+    border: 2px dashed var(--edge);
+    border-radius: 14px;
+    padding: 22px 26px 26px;
+}
+.community h2 { margin: 0 0 8px; font-size: 1.8rem; }
+.community p { margin: 0 0 16px; }
+
+/* ---- reading pages (the privacy policy) */
+.page { max-width: 760px; margin: 0 auto; padding: 8px 0 40px; }
+.page h1 { font-size: clamp(2.2rem, 6vw, 3rem); margin: 18px 0 4px; }
+.page h2 { font-size: 1.55rem; margin: 34px 0 8px; }
+.page h3 { font-size: 1.2rem; margin: 22px 0 6px; font-family: "Crimson Pro", serif; font-weight: 700; letter-spacing: 0; }
+.page .meta { color: var(--ink-soft); font-style: italic; margin: 0 0 18px; }
+.page .summary { background: var(--card); border-left: 5px solid var(--red); padding: 12px 18px; border-radius: 0 10px 10px 0; }
+.page ul { padding-left: 1.3em; }
+.page li { margin: 4px 0; }
+
+footer { margin-top: 56px; padding: 26px 0 40px; border-top: 2px solid var(--edge); text-align: center; color: var(--ink-soft); font-size: 1.05rem; }
+footer a { margin: 0 10px; }
+
+@media (max-width: 560px) {
+    body { font-size: 1.12rem; }
+    nav.top .links a { margin-left: 12px; font-size: 0.95rem; }
+}
