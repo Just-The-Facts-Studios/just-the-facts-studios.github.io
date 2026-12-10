@@ -36,18 +36,19 @@
 <main id="main">
 <article class="reading wrap">
 <h1>Privacy Policy</h1>
-<p class="meta">Effective 7 December 2026</p>
+<p class="meta">Effective 10 December 2026</p>
 
 <p class="summary">The short version: our games don't ask who you are, don't make you create an account, and we don't collect or sell
-    your personal information. Your saves stay on your device. The exceptions, chiefly the optional ads and Google Play Games in
-    Dungeons &amp; Dumbassery on Android, are listed below, game by game.</p>
+    your personal information. Your saves stay on your device. The exceptions, chiefly the optional ads, Google Play Games and
+    parties in Dungeons &amp; Dumbassery on Android, are listed below, game by game.</p>
 
 <p>This policy covers the games made by Just the Facts Studios ("we", "us"): Dungeons &amp; Dumbassery, Nebula Reach, Hired Iron,
     Echoes of Sanity and Infernal Ascent, wherever you got them (Google Play, itch.io or a direct download), and this website.</p>
 
 <h2>What we collect</h2>
-<p>We collect nothing that identifies you, and none of our games ask for your name, email address, contacts, location, photos or
-    any other personal information. The only advertising software in any of our games is the ad network in Dungeons &amp; Dumbassery
+<p>None of our games ask for your name, email address, contacts, location, photos or any other personal information. The one
+    thing we keep on a server is what a player chooses to share with their party in Dungeons &amp; Dumbassery (below): their Google
+    Play Games name and their heroes, for their party to see. The only advertising software in any of our games is the ad network in Dungeons &amp; Dumbassery
     for Android, described below; it collects some information itself, under its own privacy policy.</p>
 
 <p>One note on versions already out: our games are made with the Unity engine, and versions released before this policy also
@@ -77,6 +78,21 @@
         achievement and leaderboard totals in Play's developer tools, but we don't receive your Google account details or email address,
         and we can't read your backup. You can sign out, or delete your Play Games profile and its data, in the Google Play Games
         settings.</li>
+    <li id="parties"><strong>Parties (Android, optional).</strong> Nothing is sent until you make or join a party. Then the game
+        makes an anonymous party account for your phone (no name, email or password; just a random ID and a key, kept in the
+        game's files and in your Play Games backup) and stores your party on Google Firebase (Cloud Firestore and Firebase
+        Authentication, run by Google in the United States for us). What's stored: the party (its generated name, its invitation
+        code, its leader and the anonymous IDs of its members) and your member card: your Play Games name, up to eight of your
+        heroes (their names, unless the game's name check refuses one, and their class, race, level and power), when you last
+        played, your best Daily Dungeon score today and the hero who scored it, your last ten big moments (such as reaching a level
+        or beating a boss), and the moments you cheered; and each week's quest tally, with how much each anonymous ID added and
+        when. Only your party's members can read it, and only through the game. We can see it in Firebase's tools and use it only
+        to run parties and fix problems with them. Like any internet service, Google receives your IP address and basic details of
+        the connection when the game talks to Firebase, under <a href="https://policies.google.com/privacy">Google's privacy
+        policy</a>. <strong>Deleting it:</strong> leaving a party deletes your card from it, and the last member out deletes the
+        party. Options, Delete My Party Data, also deletes your party account; a quest tally keeps only the anonymous ID beside the
+        number it added. If you no longer have the game, ask us on our <a href="https://discord.gg/DxTftTdr82">Discord</a> with
+        your party's name and your Play Games name, and we'll delete your card and account within 30 days.</li>
     <li><strong>Report a Bug.</strong> The game can copy its version, your phone's model and Android version, your screen
         size and your hero's name, level and whereabouts to your clipboard, so you can paste them into a bug report on our
         Discord. The game doesn't send them anywhere: only what you paste yourself reaches us.</li>
